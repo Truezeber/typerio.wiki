@@ -7,7 +7,7 @@ Configuration object.
 ### Properties
 
 ```javascript
-frames: ["x", "y"],
+frames: ["▮", "▯"],
 prefix: "",
 ```
 ### Functions
