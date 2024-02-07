@@ -1,5 +1,8 @@
 # Documentation
 
+> [!NOTE]
+> Last update: `v2.0.0`.
+
 ## `typerioConfig <Object>`
 
 Default configuration object.
