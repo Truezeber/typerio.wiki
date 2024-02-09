@@ -1,7 +1,7 @@
 # Documentation
 
 > [!NOTE]
-> Last update: `v2.0.0`.
+> Last update: `v2.1.0`.
 
 ## `typerioConfig <Object>`
 
