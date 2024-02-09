@@ -50,7 +50,8 @@ typerioRender(
     speed: number, //Typing speed (ms).
     target: HTMLelement, //Target HTML element.
     clearingPolicy: boolean, //Clearing policy.
-  }
+  },
+ callback: Function //Callback ran after the animation
 )
 ```
 
